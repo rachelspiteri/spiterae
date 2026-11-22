@@ -19,7 +19,7 @@ margin-right:0;
         display:flex;
         width:100%;
         justify-content: space-between;
-        align-content: center;
+        align-items: center;align-content: center;
         padding-right:2rem;
         margin-top:1rem;
 }
@@ -118,12 +118,21 @@ margin-right:0;
     display: flex;
     align-items: center;
 }
+a.topmenu:any-link {
+    text-decoration: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:hotpink;
+}
+a.topmenu:hover {
+    color:rgba(255, 105, 180, 0);
+    text-decoration:none
+}
 a.back:any-link {
     text-decoration: none;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color:hotpink;
     margin-left:.3rem;
-    font-size:2rem
+    font-size:2.8rem
 }
 a.back:hover {
     text-decoration: underline;

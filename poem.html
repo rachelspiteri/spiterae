@@ -14,9 +14,11 @@
         }
         .topbar {
             display:flex;
-            width:100%;
+            width:98%;
             justify-content: space-between;
             align-content: center;
+            padding-right:1rem;
+            padding-left:1rem
         }
         .projecttitle {
             display:flex;
@@ -77,7 +79,6 @@
     justify-content: center;
     max-width:90%;
     justify-self:center
-
 }
 
 .image {
@@ -92,13 +93,13 @@
 }
 .img {
     object-fit:contain;
-    width:30%
+    min-width:30%;
+    padding-left:1rem
 }
 .imge {
     object-fit:contain;
     width:50%;
     padding-right:2rem
-
 }
 .flex {
     display:flex;
@@ -132,11 +133,11 @@
     overflow-x: auto;
     justify-content: space-around;
     height: 90%; 
-    margin-bottom: -40px;
-  scrollbar-width: none;
+    margin-bottom:-3rem;
+    scrollbar-width: none;
 }
 .long {
-    margin-bottom:-40px;
+    margin-bottom:-3rem;
     height: 90%; 
     margin-left: 4rem;
 }
@@ -157,8 +158,9 @@
         }
 
 .scroll ::-webkit-scrollbar {
-            display: none;
+        display: none;
         }
+
  a.back:any-link{
         margin-left:1rem;
         text-decoration:none ;
@@ -168,20 +170,27 @@
             .center {
                 width:100%
             }
+            .contents {
+        margin-inline:2rem
+            }
             .image {
-                max-width: 100vw;
+                max-width: 96vw;
                 height: min-content;
                 object-fit: contain;
+                padding-inline:auto
             }
             .images {
                 padding-right:0rem;
-                padding-left:2rem
+                padding-left:2rem;
+                margin-left:2rem
             }
             .long{
                 padding-left:2rem;
+                height:60rem
             }
             .longscroll{
                 padding-right:none;
+                height:min-content
             }
             .scroll {
                 height:min-content
@@ -204,25 +213,34 @@
      </style> 
     </head>   
 <body>
+
 <div class="topbar">
-    <div class=topmenu>
-    <a href="concepts.html" class="back">
-        <- (conceptdevelopment)
+
+<div class="topmenu">
+    <a href="concepts.html" class="topmenu">
+    (conceptdevelopment)
     </a>
-    <a href="animation.html" class="back">
+    <a href="animation.html" class="topmenu">
     (animation)
     </a>
-    <a href="illustrations.html" class="back">
+    <a href="illustrations.html" class="topmenu">
     (illustrations)
     </a>
-    <a href="about.html" class="back">
+        <a href="index.html" class="topmenu">
+    (home)
+    </a>
+    <a href="about.html" class="topmenu">
     (about)
     </a>
 </div>
+
 <div class="projecttitle">
 'Because I could not stop for Death' (2024)
 </div>
+
 </div>
+
+
 <div class="contents">
 <div class="scrollsnap">
 <img src="portfolio/poem/poemink1.jpeg" class="imag">
@@ -240,7 +258,19 @@
 A visual storytelling of Emily Dickinson's poem, 
 through experimentations with light and shadow in various mediums.
 </div>
+</div>
 
+<div>
+<div class="longscroll">
+    <img src="portfolio/poem/poemstrip.png" class="long" alt="poem">
+</div>
+<div class="header">
+    charcoal strip
+
+</div>
+</div>
+
+<div class=contents>
 <div class="flex" >
 <div class="scroll-v">
 <img src="portfolio/poem/poemanalysis copy.jpeg" class="image">
@@ -265,7 +295,7 @@ through experimentations with light and shadow in various mediums.
 </div>
 <script src="https://player.vimeo.com/api/player.js">
 </script>
-    </div>  
+
 <div class="header">
     stop-motion cutout animation with charcoal backdrop
 </div>
@@ -277,16 +307,9 @@ through experimentations with light and shadow in various mediums.
 <div class="header">
     <br>
 </div>
+</div>
 
 
-<div class="longscroll">
-    <img src="portfolio/poem/poemstrip.png" class="long" alt="poem">
-</div>
-<div class="header">
-    charcoal strip
-</div>
-</div>
-</div>
 <div class="bottom">
    <div>
  ©   rae spiteri 2026

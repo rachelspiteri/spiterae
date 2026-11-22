@@ -35,6 +35,11 @@
             display:flex;
             direction:flex;
             align-items: center;
+            max-width:95vw;
+            justify-self: center;
+        }
+        .icons {
+            filter: invert(19%) sepia(9%) saturate(3054%) hue-rotate(262deg) brightness(88%) contrast(86%);
         }
         .title {
             margin-inline:auto
@@ -47,12 +52,14 @@
        overflow-x: scroll;
        max-width:100%;
        scrollbar-width: none;
-       
+       padding-bottom: 2rem;
+       border-bottom: 2rem rgb(143, 108, 135);
+       ;
         }
         .div:hover {
             color:hotpink;
-            background-color:rgb(79, 45, 71) ;
-        }
+            background-color:rgb(143, 108, 135) ;
+    }
         .text {
             width:100%;
             font-size:1.8rem;
@@ -62,6 +69,9 @@
             letter-spacing:.2rem;
             padding-bottom: 2rem;
             font-family:"luxurious roman";
+        }
+        .text:hover{
+            background-color:rgb(67, 40, 56) ;
         }
         .movie {
             max-width:100%;
@@ -87,7 +97,7 @@
         padding-top: 2rem;
         padding-bottom: 1rem;
         gap:2rem;
-        margin-inline:2rem
+        padding-inline:2rem
     }
 
         .gif {
@@ -119,7 +129,8 @@
         }
         a.back:any-link{
             margin-left:.3rem;
-            font-size:2.4rem
+            font-size:2.4rem;
+            color:rgb(79, 45, 71) ;
         }
             @media only screen and (max-width:600px){
     body {
@@ -129,6 +140,9 @@ overflow-x: hidden;
 .page {
 padding-top: 2rem;
 margin-inline:none
+}
+.scroll{
+     
 }
 .image {
     padding-left:0
@@ -184,6 +198,14 @@ margin-inline:none
     <p class="title">
             animations
     </p>
+<div class="icons">
+<a href="mailto:rachelspiteri2004@gmail.com" class="icon">
+    <img src="https://icons.veryicon.com/png/o/business/oa-office/mail-227.png" class="icon">
+</a>  
+<a href="https://www.instagram.com/bowtiesandpiranhas/" class="icon">
+<img src="portfolio/design/instagram.png" class="icon">
+</a>      
+</div>
 </div>
 
     <div class="page"> 
@@ -214,7 +236,6 @@ margin-inline:none
     </a> 
     </div>
 
-   <br>
    <div class="div">
         <a href="endofworld.html">
     <div class="stills">
@@ -232,7 +253,6 @@ margin-inline:none
         </a>
     </div>
 
-    <br>    
     <div class="div">
         <a href="nebula.html">
      <div class="stills">

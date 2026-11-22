@@ -23,18 +23,23 @@
             flex-direction: column;
             object-fit:scale-down;  
             justify-self: center;
-            align-content:center;
+            align-self: center;
+            align-content:start;
             justify-content: center;
         }
         .topbar { 
     display:flex;
     direction:inline;
     align-items: center;
+    padding-inline:2rem;
+    width:95vw
 }
         .title {
             margin-inline:auto
         }
-
+.icons {
+    display:block
+}
         .images {
             min-width: 50%;
             display:flex;
@@ -52,7 +57,6 @@
             object-fit:scale-down
         }
         .img {
-            margin-right:1rem;
             height:80lvh
         }
         .scroll {
@@ -62,8 +66,13 @@
             justify-content: space-between;
             height: 100%;
             width:auto;
+            gap:2rem;
             max-width:100%;
             object-fit: contain;
+            justify-self:center;
+            align-self:center;
+            padding-left: 3rem;
+            margin-left: 3rem;
         }
         .flex {
             display: flex;
@@ -85,14 +94,17 @@
             width:100%;
             justify-content: center;
             max-height:90%;
-            justify-self:center
+            margin-inline:auto;
+            justify-self:center;
+            align-self:center;
+            gap:2rem
         }
         .imag { 
             width:30%;
         }
         .imagp {
             width:30%;
-            margin-inline:1rem
+        
         }
 .zoom {
     width:20rem;
@@ -109,6 +121,8 @@
 .text {
     text-align: center;
     margin-bottom: 3rem;
+    font-size:1.1rem;
+      font-family: "Luxurious Roman", serif;
 }
 
             @media only screen and (max-width:600px){
@@ -212,6 +226,14 @@ overflow-x: hidden;
     <p class="title">
         illustrations
     </p>
+<div class="icons">
+<a href="mailto:rachelspiteri2004@gmail.com" class="icon">
+    <img src="https://icons.veryicon.com/png/o/business/oa-office/mail-227.png" class="icon">
+</a>  
+<a href="https://www.instagram.com/bowtiesandpiranhas/" class="icon">
+<img src="portfolio/design/instagram.png" class="icon">
+</a>     
+</div>
 </div>
 
 <div class="page">
