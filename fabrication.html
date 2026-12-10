@@ -1,0 +1,342 @@
+<html>
+    <head>
+     <link rel="stylesheet" href="style.css">  
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Coral+Pixels&family=Geo:ital@0;1&family=Jacquard+12&family=Luxurious+Roman&family=Micro+5&family=Saira:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+     <style>
+        .html {
+            width:100vw;
+            overflow-x:hidden
+       }
+  
+        body {
+        width:100vw;
+        max-width: 100vw;
+        background-size:contain;
+        background-position: left; 
+        /*background-color:rgba(71, 125, 86, 0.877);
+        */
+        background-color:rgba(199, 246, 134, 0.877);
+    
+        overflow-x:hidden;
+        justify-content:center;
+        margin-inline:none;
+        padding-inline:none
+       } 
+
+        .page {
+            /*min-width: 90%;
+            max-*/
+            width: 100%;
+            overflow-x:hidden;  
+            /*padding-inline: 2rem;
+            padding-top:3rem;*/
+            margin-bottom: 2rem;
+            display: block;
+            align-content: center;
+            align-self: center;
+            justify-self: center;
+            justify-content:center;
+            padding-top:none;
+        /*  padding-inline:2rem;
+            margin-inline:2rem;
+  background-color:rgb(246, 248, 235);*/
+         
+        }
+
+    .topbar { 
+        display:flex;
+        direction:inline;
+        align-items: center;
+        max-width:95vw;
+        padding-inline:2rem;
+    }
+.icons {
+    filter: invert(36%) sepia(13%) saturate(1262%) hue-rotate(70deg) brightness(95%) contrast(81%);
+}
+    .title {
+    text-justify:center;
+    color:rgb(72, 107, 71);
+    }
+    .header {
+        width:100vw;
+        font-size:2rem;
+        letter-spacing:.2.4rem;
+        background-color:rgba(51, 146, 80, 0);
+        text-align: center;
+        padding-top: 1.3rem;
+        padding-bottom: 1.7rem;
+        margin-top: none;
+        margin-inline:none;
+        color: rgba(255, 255, 255, 0.812);
+
+    }
+    .header:hover {
+    /*background-color:rgb(187, 206, 112);
+     color:hotpink;*/
+    background-color:rgb(188, 208, 127);
+    color:hotpink;
+        }
+    .image {
+        max-width: fit-content;
+        height:30rem;
+        object-fit:scale-down;
+        /*mix-blend-mode: multiply;*/
+    }
+    .image:hover{
+        transform: scale(1.05);
+    }
+    .div {
+    /*  margin-inline:1.5rem;
+      padding-top:2rem;*/
+        background-color:rgba(110, 164, 108, 0);
+        color: rgba(255, 255, 255, 0.812);
+    } 
+
+    .div:hover {
+        /*background-color:rgba(18, 36, 22, 0.378);/*
+        */color:hotpink;
+        background-color:rgb(71, 107, 82);
+    }
+
+    .scroll {
+        display:flex;
+            max-width:100%; 
+            width:100%;
+        scrollbar-width: none;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: space-evenly;
+        object-fit: scale-down;
+        /*background-color:rgb(246, 248, 235);*/
+        padding-top: 2rem;
+        padding-bottom: 1rem;
+        /*margin-top: 2rem;*/
+        margin-bottom: none;
+        gap:1.3rem;
+        padding-inline:2rem;
+        padding-right:2rem;
+        }
+    .scroll:hover {
+      /*  background-color:rgba(219, 227, 209, 0.995);
+     */   }
+    .long {
+        height:100%;
+        aspect-ratio: auto;
+        display: inline-block;
+        object-fit: contain;
+        max-height: 90vh;
+          }
+    .longscroll {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: space-around;
+        object-fit: contain;
+        scrollbar-width:none;
+        padding-top:1.5rem;
+        margin-bottom:-3rem;
+        padding-left:2rem
+         }
+    .longscroll:hover {
+        background-color:rgba(240, 248, 255, 0)
+    }
+    .longscroll ::-webkit-scrollbar {
+        display: none;
+        }
+    .scroll ::-webkit-scrollbar {
+        display: none;
+        }
+    a.back:any-link{
+        text-decoration:none ;
+        color:rgb(72, 107, 71);
+        }
+    a.back:hover{
+        color:hotpink
+    }
+    a:link{color:inherit;
+    text-decoration: none;}
+    a:hover{color: hotpink;
+    text-decoration:none }
+
+        @media only screen and (max-width:600px){
+    body {
+min-width: 100vw;
+overflow-x: hidden;
+}
+.page {
+padding-top: 1rem;
+justify-self: center;
+align-self: center;  
+margin-inline: none;
+padding-inline:none
+}
+.div {
+margin-inline:0;
+background-color:rgb(71, 107, 82);
+}
+.div:hover {
+    color:
+}
+.scroll {
+
+}
+.image {
+    height:40rem
+}
+.long {
+    max-height:50vh
+}
+.text {
+ font-size:  1.6rem 
+}
+        }
+        @media  (max-width: 1024px) {
+body {
+    width:100lvw;
+    margin-inline:none
+
+}
+.topbar { 
+    display:flex;
+    direction:inline;
+    align-items: center;
+    padding-inline:none
+}
+.title {
+    margin-inline:none
+}
+.page {
+    padding-top:0;
+    padding-left: 2rem;
+    padding-right: 1rem;
+
+}
+.div {
+margin-inline:0;
+margin-bottom: 2rem;
+background-color:rgb(71, 107, 82);
+}
+.scroll {
+    padding-left:0;
+    padding-right:none
+}
+}
+
+     </style> 
+</head>
+<body>
+    <div class="topbar">
+    <div class="back">
+<a href="index.html" class="back"> <-- </a>  
+</div>
+
+<p class="title">
+fabrication
+</p>
+<div class="icons">
+<a href="mailto:rachelspiteri2004@gmail.com" class="icon">
+    <img src="https://icons.veryicon.com/png/o/business/oa-office/mail-227.png" class="icon">
+</a>  
+<a href="https://www.instagram.com/bowtiesandpiranhas/" class="icon">
+<img src="portfolio/design/instagram.png" class="icon">
+</a>      
+</div>
+</div>
+
+<div class=page>
+   
+<div class="div">
+<a href="creaturefeature.html">
+    <div class="scroll">
+
+    <img src="portfolio/theatre/theatre1.JPG" class="image">
+    <img src="portfolio/theatre/theatre2.JPG" class="image">
+    <img src="portfolio/theatre/theatre3.JPG" class="image">
+<img src="portfolio/theatre/stagebeads.JPG" class="image">
+</div>
+<div class="header">
+        creature feature
+</div>
+</a>
+</div>
+
+
+<div class="div">
+<div class="scroll">
+    <img src="portfolio/stage/curtains.jpg" class="image">
+    <img src="portfolio/stage/curtain.png" class="image">
+    <img src="portfolio/stage/stage.jpg" class="image">
+    <img src="portfolio/stage/stageink.jpg" class="image">
+</div>
+<div class="header">
+    shadow theatre
+</div>
+</div>
+
+<div class="div">
+  <a href=poem.html>
+<div class="longscroll">
+    <img src="portfolio/poem/poemstrip.png" class="long" alt="poem">
+</div>
+<div class=header >
+    'Because I could not stop for death'
+</div>
+</a>
+</div>
+
+<div class-="div">
+<a href="endofworld.html">     
+<div class="scroll">
+    <img src="portfolio/end of world/eowsketch.jpg" class="image">
+    <img src="portfolio/end of world/eowbts1.jpg" class="image">
+    <img src="portfolio/end of world/eowstoryboard.jpg" class="image">
+   <img src="portfolio/end of world/eowbts3.jpg" class="image">
+</div>
+<div class="header">
+    end of world     
+
+</div>
+</a>
+</div>
+
+
+</div>  
+
+</div>
+<div class="bottom" style="filter:invert(1)">
+   <div>
+ ©   rae spiteri 2026
+</div> 
+<div>
+<a href="mailto:rachelspiteri2004@gmail.com" class="icon">
+    <img src="https://icons.veryicon.com/png/o/business/oa-office/mail-227.png" class="icon">
+</a>  
+<a href="https://www.instagram.com/bowtiesandpiranhas/" class="icon">
+<img src="portfolio/design/instagram.png" class="icon">
+</a>     
+ 
+</div>
+</div>
+<div class="bottom">
+    <a href="index.html" class="menu">
+    (home)
+    </a>
+    <a href="concepts.html" class="menu">
+    (conceptdevelopment)
+    </a>
+    <a href="animation.html" class="menu">
+    (animation)
+    </a>
+    <a href="illustrations.html" class="menu">
+    (illustrations)
+    </a>
+    <a href="about.html" class="menu">
+    (about)
+    </a>
+</div>
+
+
+</body>
+</html>
